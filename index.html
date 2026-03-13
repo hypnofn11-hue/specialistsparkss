@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Specialist Sparks | Electrical Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+    html{
+scroll-behavior:smooth;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f1115;
+color:white;
+}
+
+/* HEADER */
+
+header{
+position:absolute;
+width:100%;
+top:0;
+left:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+z-index:100;
+}
+
+.logo img{
+height: 180px;px;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#ddd;
+font-size:14px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff7a00;
+}
+
+.cta-btn{
+background:#ff7a00;
+padding:10px 20px;
+border-radius:6px;
+text-decoration:none;
+color:white;
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+padding:0 80px;
+position:relative;
+overflow:hidden;
+}
+
+.slider{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-2;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+background-size:cover;
+background-position:center;
+opacity:0;
+transition:opacity 1.5s ease-in-out;
+}
+
+.slide.active{
+opacity:1;
+}
+
+.slide:nth-child(1){
+background-image:url("https://images.unsplash.com/photo-1581093458791-9d15482442f2");
+}
+
+.slide:nth-child(2){
+background-image:url("https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc");
+}
+
+.slide:nth-child(3){
+background-image:url("https://images.unsplash.com/photo-1503387762-592deb58ef4e");
+}
+
+.hero::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+z-index:-1;
+}
+
+.hero-content{
+max-width:600px;
+}
+
+.hero small{
+letter-spacing:2px;
+color:#ff7a00;
+}
+
+.hero h1{
+font-size:52px;
+margin:15px 0;
+}
+
+.hero p{
+color:#d0d0d0;
+margin-bottom:30px;
+line-height:1.6;
+}
+
+.hero-buttons{
+display:flex;
+gap:15px;
+}
+
+.btn-primary{
+background:#ff7a00;
+padding:14px 30px;
+border-radius:6px;
+text-decoration:none;
+color:white;
+font-weight:600;
+}
+
+.btn-secondary{
+border:2px solid white;
+padding:12px 28px;
+border-radius:6px;
+text-decoration:none;
+color:white;
+}
+
+/* ABOUT */
+
+.about{
+padding:80px;
+background:#0f1115;
+}
+
+.about-container{
+display:flex;
+align-items:center;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.about-image img{
+width:100%;
+max-width:500px;
+border-radius:10px;
+}
+
+.about-text{
+max-width:600px;
+}
+
+.about-text h2{
+font-size:36px;
+margin-bottom:20px;
+}
+
+.about-text p{
+color:#d0d0d0;
+margin-bottom:15px;
+line-height:1.6;
+}
+
+.about-stats{
+display:flex;
+gap:30px;
+margin-top:25px;
+flex-wrap:wrap;
+}
+
+.stat h3{
+color:#ff7a00;
+font-size:28px;
+}
+
+.stat p{
+font-size:14px;
+color:#aaa;
+}
+
+/* SERVICES */
+
+.services{
+padding:80px;
+background:#12151c;
+text-align:center;
+}
+
+.services h2{
+font-size:36px;
+margin-bottom:40px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.service-card{
+background:#1a1f29;
+padding:30px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.service-card:hover{
+transform:translateY(-6px);
+}
+
+.service-card h3{
+margin-bottom:10px;
+color:#ff7a00;
+}
+
+/* EMERGENCY */
+
+.emergency{
+background:linear-gradient(90deg,#ff7a00,#ff5400);
+padding:60px 80px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.call-btn{
+background:white;
+color:#ff5400;
+padding:12px 24px;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:#0b0d11;
+color:#aaa;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+header{
+padding:20px;
+}
+
+.hero{
+padding:0 20px;
+}
+
+.services{
+padding:60px 20px;
+}
+
+.about{
+padding:60px 20px;
+}
+
+.emergency{
+padding:40px 20px;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="logo.png" alt="Specialist Sparks Logo">
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<a class="cta-btn" href="#">Book Service</a>
+
+</header>
+
+<section class="hero">
+
+<div class="slider">
+<div class="slide active"></div>
+<div class="slide"></div>
+<div class="slide"></div>
+</div>
+
+<div class="hero-content">
+
+<small>SAFE • RELIABLE • PROFESSIONAL</small>
+
+<h1>Trusted Electrical Services For Your Home</h1>
+
+<p>
+Specialist Sparks provides expert electrical installation,
+repairs, and maintenance services for homes and businesses.
+</p>
+
+<div class="hero-buttons">
+<a href="#" class="btn-primary">Contact Us</a>
+<a href="#" class="btn-secondary">Our Services</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<div class="about-container">
+
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1581093458791-9d15482442f2">
+</div>
+
+<div class="about-text">
+
+<h2>About Specialist Sparks</h2>
+
+<p>
+Specialist Sparks is a trusted electrical service provider
+delivering safe and professional solutions for homes and businesses.
+Our qualified electricians ensure every job meets the highest
+safety and quality standards.
+</p>
+
+<p>
+From installations to repairs and inspections, we pride ourselves
+on reliability, transparent pricing, and excellent customer service.
+</p>
+
+<div class="about-stats">
+
+<div class="stat">
+<h3>15+</h3>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h3>1200+</h3>
+<p>Jobs Completed</p>
+</div>
+
+<div class="stat">
+<h3>300+</h3>
+<p>Happy Clients</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="services" id="services">
+
+
+<h2>Our Team</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+<h3>Harry</h3>
+<p>Specialist electrician focused on residential wiring, lighting installations, and electrical upgrades, 
+    
+    FUCKED BOTH OF THE MAYOS</p>
+</div>
+
+<div class="service-card">
+<h3>Henry</h3>
+<p>Expert in fault finding and electrical repairs, ensuring safe and reliable systems, 
+    
+    HENRYS MILK ISLE.</p>
+</div>
+
+<div class="service-card">
+<h3>George</h3>
+<p>Commercial electrical specialist handling installations, inspections, and maintenance,
+    
+    HARDEST MAN IN THE UK</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="emergency">
+
+<div>
+<h2>Need an Electrician Fast?</h2>
+<p>24/7 emergency electrical services available.</p>
+</div>
+
+<a href="#" class="call-btn">Call Now</a>
+
+</section>
+
+<footer>
+© 2026 Specialist Sparks Electrical Services
+</footer>
+
+<script>
+
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+function changeSlide(){
+
+slides[index].classList.remove("active");
+
+index++;
+
+if(index>=slides.length){
+index=0;
+}
+
+slides[index].classList.add("active");
+
+}
+
+setInterval(changeSlide,5000);
+
+</script>
+
+</body>
+</html>
